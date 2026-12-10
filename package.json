@@ -1,0 +1,14 @@
+{
+  "name": "ci-cd-node-lab",
+  "version": "1.0.0",
+  "description": "Hands-on Node.js service for learning CI/CD as a Platform/Cloud Engineer",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "lint": "node --check src/app.js src/server.js test/app.test.js",
+    "test": "node --test"
+  }
+}
